@@ -1,0 +1,51 @@
+@media screen and (max-width: 420px) {
+    body {
+        background: red;
+        font-size: 17px;
+        margin: 5px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
+
+@media screen and (min-width: 420px) {
+    body {
+        background: black;
+        font-size: 18px;
+        color: white;
+        margin: 5px;
+    }
+}
+
+@media screen and (min-width: 794px) {
+    body {
+        background: purple;
+        margin: 5px;
+    }
+}
+
+@media screen and (min-width: 1020px) {
+    body {
+        background: green;
+        font-size: 17px;
+        margin: 0px auto;
+        max-width: 1020px;
+    }
+
+    figcaption {
+        font-size: 22px;
+    }
+}
+
+img {
+	max-width: 100%;
+}
+figure {
+	margin: 0;
+}
